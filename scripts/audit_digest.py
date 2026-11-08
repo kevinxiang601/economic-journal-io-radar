@@ -88,7 +88,7 @@ def main() -> int:
         unknown = set(headings) - allowed_codes
         if unknown:
             errors.append(f"non-UTD24 management section: {sorted(unknown)}")
-    if scoring_v2 and "- 研究评价：" in main_text:
+    if scoring_v2:
         header = re.split(r"^## ", main_text, maxsplit=1, flags=re.M)[0]
         fields = re.findall(r"^- \*\*([^*]+)\*\*", header, re.M)
         if fields != ['运行窗口', '发现与筛选']:
@@ -146,8 +146,8 @@ def main() -> int:
         for field in ["- DOI：", "- 方向：", "- Abstract：", "- 官方来源：", "- 直白解释："]:
             if field not in block:
                 errors.append(f"main entry {idx} missing {field}")
-        if scoring_v2 and "- 研究评价：" not in block:
-            errors.append(f"main entry {idx} missing research evaluation")
+        if scoring_v2 and re.search(r"^(?:- |#{1,6}\s+)研究评价[：:]?", block, re.M):
+            errors.append(f"main entry {idx} has a separate research evaluation; omit it in new reports")
         abstract = re.search(r"^- Abstract：(.+)$", block, re.M)
         if abstract and "摘要暂缺" not in abstract.group(1):
             if cjk_count(abstract.group(1)) < 80:
@@ -160,9 +160,7 @@ def main() -> int:
         explanation = re.search(r"^- 直白解释：(.+)$", block, re.M)
         if explanation:
             sentence_count = len(re.findall(r"[。！？!?]", explanation.group(1)))
-            if scoring_v2 and sentence_count != 3:
-                errors.append(f"main entry {idx} plain explanation must have exactly three sentences")
-            elif sentence_count < 3:
+            if sentence_count < 3:
                 warnings.append(f"main entry {idx} plain explanation may have fewer than three sentences")
         if "- 中文摘要转述：" in block or "- Abstract（原文摘录）：" in block:
             errors.append(f"main entry {idx} contains a second or legacy abstract field; remove it")

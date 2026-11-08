@@ -32,8 +32,7 @@ Environmental economics remains secondary: retain only closely relevant four/fiv
 - DOI：[doi](https://doi.org/...)
 - 方向：... ｜ 方法：结构IO ｜ 贴合度：★★★★（总分 83/100：议题 29/35，方法 37/45，锚点 9/10，延伸 8/10；具体模型、识别和反事实的借鉴价值）
 - Abstract：作者完整摘要的中文翻译。逐句对应原文、保持原句顺序和全部信息；术语应按语境自然意译，必要时用括号做一句话解释，不能机械直译。
-- 直白解释：固定三句话。第一句说现实问题；第二句说怎么做和发现什么；第三句说为什么值得用户读。
-- 研究评价：基于原文评价关键机制、相对基准的增量或实证识别与创意；使用research-method-distiller指导。
+- 直白解释：通常4–6句、约180–300字，按论文内容适度调整。用生活化问题或例子开头，再讲研究怎么做、核心发现和必要条件、为什么会这样，以及对用户研究的具体启发；专业词用大白话解释，不重复翻译摘要，不凑长度。
 - 官方来源：[Publisher abstract](...)
 
 ## 2星观察区
@@ -49,7 +48,7 @@ NBER entries additionally include one concise field before Abstract: `- 入选�
 
 The finished digest is a reading document, not a run report. After the papers, keep only a genuinely useful optional observation section and the cumulative inclusion list needed for future deduplication. Use the exact heading `## 2星观察区` only when there are retained observations; omit it when empty. Do not append coverage tables, candidate/exclusion totals, channel-by-channel status, RSS/CLI logs, download-failure inventories, generic conclusions, or a completion report. Do not create another user-facing audit/download file instead.
 
-For both research tracks, the header after the dated title contains exactly `运行窗口` and `发现与筛选`. Omit standalone scope, first-online-policy, scoring-version and completion paragraphs from that header. Screening counts belong only in its concise discovery line. Read `management.md` for the new research-evaluation paragraph shared by both tracks. Economics has no count cap; management has at most30 papers, with relevance before recency and no low-fit filling.
+For both research tracks, the header after the dated title contains exactly `运行窗口` and `发现与筛选`. Omit standalone scope, first-online-policy, scoring-version and completion paragraphs from that header. Screening counts belong only in its concise discovery line. Each paper has a full Chinese `Abstract` and one richer `直白解释`, with no separate `研究评价` section. Economics has no count cap; management has at most30 papers, with relevance before recency and no low-fit filling.
 
 Maintain coverage, channel differences, unresolved candidates, exclusions and continuation checkpoints internally in the task's existing notes or working data; examine all eight journals and NBER even when no details appear in the digest. Keep the cumulative list with stable DOI/NBER IDs, normalized title, first inclusion date, publication status and known cross-version links. Do not add rejected or unverified candidates to that list. A material unresolved verification limit may warrant one short note in the affected journal/paper; preserve it when it changes how a reader should interpret a claim, rather than displaying process detail by default.
 
@@ -65,7 +64,7 @@ For the first Codex run, add `## 历史漏检补录` if older online-first paper
 
 ## Writing pass
 
-Use the user's `anti-defensive-writing` skill when available. For explanations, admission/rating reasons and necessary notes, lead with the actual research question, finding or contribution. Remove habitual hedges, hypothetical objections, repetitive modesty, and generic endings such as `但不能直接推广` or `仍需结合具体情况` when they add no specific information. A real limitation affecting causal interpretation, application or evidence belongs once in the relevant sentence, stated precisely; do not append a disclaimer to every paper. Keep the three-sentence explanation format and its substantive reading value.
+Use the user's `anti-defensive-writing` skill when available. For explanations, admission/rating reasons and necessary notes, lead with the actual research question, finding or contribution. Remove habitual hedges, hypothetical objections, repetitive modesty, and generic endings such as `但不能直接推广` or `仍需结合具体情况` when they add no specific information. A real limitation affecting causal interpretation, application or evidence belongs once in the relevant sentence, stated precisely; do not append a disclaimer to every paper. The richer explanation normally uses four to six sentences covering the real problem, method, main finding, mechanism and concrete reading value. Theory can explain whose incentives change; empirical work can explain what comparison supports the finding. Use only source-supported details, distinguish causal evidence from association, and do not require a benchmark comparison or counterintuitive effect for every paper.
 
 The full Abstract is a source-faithful translation, not a discretionary summary: retain all sentences, conditions, uncertainty, contrasts, numbers and unfavorable findings from the source. Improve Chinese phrasing without deleting qualifications or turning association into causation. Keep the two kinds of text distinct: faithful abstract translation and concise original explanation. If the separate writing skill is absent in another installation, apply these rules directly.
 
