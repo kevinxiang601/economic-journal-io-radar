@@ -28,6 +28,10 @@ JOURNALS = {
 }
 
 TOPIC_PATTERNS = {
+    "information_design": r"information design|bayesian persuasion|disclos|signal|information provision|information control",
+    "behavioral_io": r"behavioral|behavioural|limited attention|inattention|loss aver|reference.depend|salience|biased belief",
+    "consumer_search": r"consumer search|search cost|search order|sequential search|consideration set|search friction|ranking|recommend",
+    "contract_design": r"contract design|principal.agent|moral hazard|adverse selection|delegation|incentive compat",
     "io": r"compet|collu|pricing|price discrimination|merger|acquisition|market power|markup|entry|auction|antitrust|oligopol|monopol|vertical|search|advertis",
     "platform": r"platform|two-sided|recommend|ranking|algorithm|artificial intelligence|privacy|data|digital|intermediar",
     "supply_chain": r"supply chain|procurement|contract|bargain|production network|firm-to-firm|global value chain|sourcing|supplier|buyer|resilien|disruption",

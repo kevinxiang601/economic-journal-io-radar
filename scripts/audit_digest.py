@@ -38,6 +38,8 @@ def main() -> int:
     errors: list[str] = []
     warnings: list[str] = []
     scoring_v2 = bool(re.search(r"评分口径[^\n]*v2|议题\s*\d+/35[，,]\s*方法\s*\d+/45", text))
+    if '（已下载）' in text:
+        errors.append('download-status markers are no longer used')
     management = text.startswith("# 管理学顶刊速览")
 
     required_sections = ["## 已收录清单（累计）"]

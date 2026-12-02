@@ -54,9 +54,9 @@ Maintain coverage, channel differences, unresolved candidates, exclusions and co
 
 Order journal sections AER/JPE/QJE/JET/IIO/RAND J/Econometrica/ReStud, then NBER, optional observation, and cumulative records. Within each journal, order by stars, final score, and first-online date descending. Use `Online First` or `Articles in Press` when volume/issue/pages are not yet assigned. A zero-result section needs at most `本期无新增。`, without a search narrative; an all-zero report can simply state no new eligible papers and retain the cumulative list.
 
-Match all coauthors against the configured laureate roster when supplied. Bold matching names only, leaving other authors unbolded. Example: `**1.** **Daron Acemoglu**, Coauthor (YYYY-MM). **Title. JPE, Ahead of Print.（已下载）**`. Do not bold the entire author list or add an award label or separate laureate section. Selection and scoring depend on relevance and method, not awards.
+Match all coauthors against the configured laureate roster when supplied. Bold matching names only, leaving other authors unbolded. Example: `**1.** **Daron Acemoglu**, Coauthor (YYYY-MM). **Title. JPE, Ahead of Print.**`. Do not bold the entire author list or add an award label or separate laureate section. Selection and scoring depend on relevance and method, not awards.
 
-Append `（环境）` to every retained four- or five-star title selected through the environmental direction, both standalone and close intersection papers. Place download status after it: `**Title. Journal, status.（环境）（已下载）**`. Preserve `（环境）` in cumulative records. No environmental papers enter the observation section. Do not create a separate environmental report or duplicate one study across directions. The DOI and normalized title used for deduplication exclude presentation markers.
+Append `（环境）` to every retained four- or five-star title selected through the environmental direction, both standalone and close intersection papers. Preserve `（环境）` in cumulative records. No environmental papers enter the observation section. Do not create a separate environmental report or duplicate one study across directions. The DOI and normalized title used for deduplication exclude presentation markers.
 
 Each paper has only one abstract presentation, labeled exactly `Abstract：`. Translate the complete author abstract into Chinese sentence by sentence, retain the original sentence order, and preserve all reported methods, qualifications, directions, and numerical results. Prefer idiomatic accuracy over word-for-word translation when a literal rendering would confuse a non-specialist, but do not add claims absent from the source. Do not place an English abstract beside it. Search the public abstract aggressively even when the full article is paywalled; a paywalled PDF does not imply a missing abstract. Use `Abstract：摘要暂缺` only after the publisher, DOI metadata, Crossref, author manuscript, institutional repository, RePEc/SSRN, and exact-title search all fail; keep the attempted channels in internal notes. `官方来源` is always the last bullet in the paper block.
 
@@ -68,9 +68,6 @@ Use the user's `anti-defensive-writing` skill when available. For explanations, 
 
 The full Abstract is a source-faithful translation, not a discretionary summary: retain all sentences, conditions, uncertainty, contrasts, numbers and unfavorable findings from the source. Improve Chinese phrasing without deleting qualifications or turning association into causation. Keep the two kinds of text distinct: faithful abstract translation and concise original explanation. If the separate writing skill is absent in another installation, apply these rules directly.
 
-## Paper download handoff
+## Paper access
 
-Use a dated subfolder under the configured paper directory (see `configuration.md`).
-If the main list contains at most 10 four- and five-star papers in total, target both star levels; otherwise target only five-star papers. After a full PDF is downloaded and validated, append `（已下载）` to that paper's bold title in the same day's digest. Do not create a separate download list or manifest. A missing marker means no validated PDF was saved in that run; do not mark a paper based on an abstract page, HTML page, failed request, or unverified file.
-
-Validation requires PDF file identification, a nonzero page count, and a title check from document metadata or first-page text. Do not retain partial downloads, login pages, CAPTCHA pages, or publisher error pages. The marker is added only after all validation checks pass.
+The user downloads papers manually. Do not download or retain PDF binaries or output download-status markers. Official sources stay last; keep DOI/title history after PDF deletion.
