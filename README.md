@@ -8,7 +8,9 @@
 
 经济学不设篇数上限，管理学每期最多30篇，均以关联度、具体贡献与方法可借鉴性优先，发表时间作为次级取舍依据。管理学先扫描45天候选，可收窄主要窗口，但要回查略早的高关联论文，不用新近弱关联论文凑数量。
 
-管理学严格限UTD24、24刊全部检查。除MS、Marketing Science、MSOM、POM、JM、JMR，还深入ISR、MISQ、Organization Science、SMJ、JCR、JOM等的相关研究；会计、金融等期刊同样扫描后按贡献筛选。完整名单与检索入口见[UTD24目录](references/management-journals.json)，流程见[管理学模式](references/management.md)。优先传统均衡博弈、合同与信息设计，以及DID、IV、RD/RDD、DDD、实验、清晰的结构IO；算法博弈与算法性能主导的工作通常排除，陌生估计方法本身为主要创新的工作降低方法适配分。管理学不纳入NBER或UTD24之外论文。
+管理学严格限UTD24、24刊全部检查。除MS、Marketing Science、MSOM、POM、JM、JMR，还深入ISR、MISQ、Organization Science、SMJ、JCR、JOM等的相关研究；会计、金融等期刊同样扫描后按贡献筛选。完整名单与检索入口见[UTD24目录](references/management-journals.json)，流程见[管理学模式](references/management.md)。优先传统均衡博弈、合同与信息设计，以及DID、IV、RD/RDD、DDD、实验、清晰的结构IO；算法博弈与算法性能主导的工作通常排除，因果森林等陌生估计方法本身为主要创新的工作排除，ML的实质经济发现按管理学流程取舍。管理学不纳入NBER或UTD24之外论文。
+
+后续管理学进一步偏重传统均衡博弈，实证优先DID/IV/RDD等准实验，实验研究也可纳入。ML论文按OM、IS、经济学/IO和平台经济结论的实质价值判断；因果森林等陌生估计创新为主要贡献的文章排除。主题更集中上述领域，销售经理激励、销售薪酬目标管理等偏人员管理题目不收录。其他领域仅因具体核心贡献精选；这些调整不回改历史报告。细分方法档位以管理学流程为准。
 
 经济学范围如下：
 

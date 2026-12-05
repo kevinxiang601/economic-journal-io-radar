@@ -14,6 +14,8 @@ Support economics and management reports. Honor an explicit manual track; the ma
 
 Management mode reads [references/management.md](references/management.md) completely and replaces economics-only journal/NBER discovery with all UTD24 journals. The workflow below is the economics mode; shared abstract, deduplication, rating and writing rules apply to both. Both tracks retain the full Chinese abstract and a richer `直白解释` paragraph as their two substantive reading fields; omit a separate `研究评价` paragraph. Follow the explanation guidance in `references/output-spec.md`. Both report headers contain only the run window and discovery/screening line, not process explanations.
 
+For future management reports, apply the 2026-12-05 management-specific topic and method priorities in `management.md`: traditional equilibrium games first, classical quasi-experiments next, experiments eligible, ML eligible for substantive core economic findings, and causal-forest/advanced-estimator-led work excluded. Prioritize OM, IS, economics/IO and platforms; exclude sales-manager incentive and sales-personnel management papers. These overrides do not change economics screening or historical reports.
+
 Produce the weekly eight-journal radar plus NBER working papers. Read
 [references/configuration.md](references/configuration.md) for output paths and optional local overrides.
 Treat older WorkBuddy material only as history and visual reference; do not invoke or inherit its search logic.
